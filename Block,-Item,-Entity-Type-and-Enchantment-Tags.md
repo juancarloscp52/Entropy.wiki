@@ -371,3 +371,20 @@ Contains items that will not get converted by midas touch.
 Contains items that won't be fixed by the Fix Items event.
 This tag group is empty by default.
 </details>
+<details>
+<summary><b><h3><code>entropy:midas_touch_golden_items</code></h3></b></summary>
+Contains gold items that midas touch event will not attempt to swap.
+
+  ```json
+{
+    "replace": false,
+    "values": [
+      {
+        "id": "#minecraft:piglin_loved",
+        "required": false
+      },
+      "minecraft:gold_nugget"
+    ]
+}
+  ```
+</details>
