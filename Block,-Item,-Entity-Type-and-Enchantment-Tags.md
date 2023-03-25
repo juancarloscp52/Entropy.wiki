@@ -201,6 +201,10 @@ This tag group is empty by default.
 Contains entities that will stay visible during the Invisible Everyone event.
 This tag group is empty by default.
 </details>
+<details>
+<summary><b><h3><code>entropy:no_rainbow_trail</code></h3></b></summary>
+Contains entities that will not have a rainbow trail when Rainbow Trail event is enabled. This tag group is empty by default.
+</details>
 
 ***
 # Available Item Tags
